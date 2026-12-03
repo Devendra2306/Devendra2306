@@ -158,6 +158,7 @@ def render_readme(cfg, projects, repos=None):
     if cfg.get("stack"):
         sections.append(link("Technology", "#technology"))
     sections.append(link("GitHub activity", "#github-activity"))
+    sections.append(link("Contribution snake", "#contribution-snake"))
     lines += [f'<p align="center">{" · ".join(sections)}</p>', ""]
 
     if projects:
@@ -245,16 +246,14 @@ def render_readme(cfg, projects, repos=None):
         "  </picture>",
         "</div>",
         "",
-        "<details>",
-        "  <summary>Contribution snake animation</summary>",
+        "### Contribution snake",
         "",
-        '  <div align="center">',
-        "    <picture>",
-        f'      <source media="(prefers-color-scheme: dark)" srcset="{snake}-dark.svg">',
-        f'      <img src="{snake}.svg" alt="Animated snake moving through the GitHub contribution grid">',
-        "    </picture>",
-        "  </div>",
-        "</details>",
+        '<div align="center">',
+        "  <picture>",
+        f'    <source media="(prefers-color-scheme: dark)" srcset="{snake}-dark.svg">',
+        f'    <img src="{snake}.svg" alt="Animated snake moving through the GitHub contribution grid">',
+        "  </picture>",
+        "</div>",
         "",
     ]
     return "\n".join(lines)

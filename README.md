@@ -17,7 +17,7 @@
   </p>
 </div>
 
-<p align="center"><a href="#featured-projects">Projects</a> · <a href="#technology">Technology</a> · <a href="#github-activity">GitHub activity</a></p>
+<p align="center"><a href="#featured-projects">Projects</a> · <a href="#technology">Technology</a> · <a href="#github-activity">GitHub activity</a> · <a href="#contribution-snake">Contribution snake</a></p>
 
 ## Featured projects
 
@@ -115,13 +115,11 @@
   </picture>
 </div>
 
-<details>
-  <summary>Contribution snake animation</summary>
+### Contribution snake
 
-  <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devendra2306/Devendra2306/output/github-snake-dark.svg">
-      <img src="https://raw.githubusercontent.com/Devendra2306/Devendra2306/output/github-snake.svg" alt="Animated snake moving through the GitHub contribution grid">
-    </picture>
-  </div>
-</details>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devendra2306/Devendra2306/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Devendra2306/Devendra2306/output/github-snake.svg" alt="Animated snake moving through the GitHub contribution grid">
+  </picture>
+</div>
