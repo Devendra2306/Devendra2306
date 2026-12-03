@@ -12,14 +12,15 @@
 
 github: Devendra2306
 name: Devendra Divakar
-headline: AI/ML & Backend Engineer
+headline: Full-Stack Developer · Frontend, Backend & AI/ML
 header_image: assets/profile-header.png
 tagline: >-
-  I build document Q&A systems that cite their sources, APIs that hold up under
-  load, and the backend services that connect them.
+  I build responsive web interfaces, the APIs behind them, and AI features
+  like document Q&A with cited answers.
 
-open_to: AI/ML + Backend internships (2026–27)
+open_to: Frontend, full-stack & AI/ML internships (2026–27)
 intro_lines:
+  - "React and Next.js interfaces"
   - "Document AI with cited answers"
   - "Backend APIs built for scale"
   - "Open to 2026–27 internships"
@@ -35,15 +36,23 @@ links:
 
 # Group technologies by area.
 stack:
+  Frontend: [HTML, CSS, TypeScript, React, Next.js, Vite, Tailwind CSS, GSAP, Motion]
   AI: [Python, LangChain, RAG, ChromaDB, Gemini API, PyTorch]
   Backend: [FastAPI, Node.js, Express, Django, PostgreSQL, Prisma, DynamoDB]
   Cloud: ["AWS (Lambda, S3, API Gateway)", Docker, Render, Vercel]
-  Frontend: [React, Vite, TailwindCSS]
   Languages: [Python, JavaScript, Java, C++]
   Tooling: [Git, GitHub, Postman]
 
 # Featured projects appear in this order. Use "owner/name" for each repository.
 projects:
+  - repo: Devendra2306/personal-portfolio
+    title: Personal Portfolio
+    summary: A Next.js portfolio with animated project and skills sections, smooth scrolling, and a contact form.
+    stack: [Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion]
+    highlights:
+      - "Section reveals use a static fallback for visitors who prefer reduced motion"
+      - "The projects section integrates GitHub repository data"
+
   - repo: Devendra2306/CHAT-BOT-
     title: RAG Document Q&A
     summary: Upload a document, ask in plain language, get answers grounded in the text with cited sources.

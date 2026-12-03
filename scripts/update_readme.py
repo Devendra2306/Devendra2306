@@ -198,12 +198,12 @@ def render_readme(cfg, projects, repos=None):
 
     if cfg.get("stack"):
         lines += ["## Technology", ""]
-        icons = "https://skillicons.dev/icons?i=python,fastapi,nodejs,postgres,aws,docker,react,git"
+        icons = "https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,python,fastapi,postgres,docker"
         lines += [
             '<p align="center">',
             "  <picture>",
             f'    <source media="(prefers-color-scheme: dark)" srcset="{escape(icons + "&theme=dark&perline=8")}">',
-            f'    <img src="{escape(icons + "&theme=light&perline=8")}" alt="Python, FastAPI, Node.js, PostgreSQL, AWS, Docker, React and Git">',
+            f'    <img src="{escape(icons + "&theme=light&perline=8")}" alt="React, Next.js, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL and Docker">',
             "  </picture>",
             "</p>",
             "",

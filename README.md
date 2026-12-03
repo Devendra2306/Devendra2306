@@ -2,14 +2,14 @@
 
 <div align="center">
   <h1><img src="assets/profile-header.png" alt="Devendra Divakar" width="100%"></h1>
-  <p><strong>AI/ML &amp; Backend Engineer</strong></p>
+  <p><strong>Full-Stack Developer · Frontend, Backend &amp; AI/ML</strong></p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://img.shields.io/badge/Document%20AI%20with%20cited%20answers-6D28D9?style=flat-square">
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=32&amp;lines=Document+AI+with+cited+answers%3BBackend+APIs+built+for+scale%3BOpen+to+2026%E2%80%9327+internships&amp;color=C4B5FD">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=32&amp;lines=Document+AI+with+cited+answers%3BBackend+APIs+built+for+scale%3BOpen+to+2026%E2%80%9327+internships&amp;color=6D28D9" alt="Document AI with cited answers · Backend APIs built for scale · Open to 2026–27 internships">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://img.shields.io/badge/React%20and%20Next.js%20interfaces-6D28D9?style=flat-square">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=32&amp;lines=React+and+Next.js+interfaces%3BDocument+AI+with+cited+answers%3BBackend+APIs+built+for+scale%3BOpen+to+2026%E2%80%9327+internships&amp;color=C4B5FD">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=32&amp;lines=React+and+Next.js+interfaces%3BDocument+AI+with+cited+answers%3BBackend+APIs+built+for+scale%3BOpen+to+2026%E2%80%9327+internships&amp;color=6D28D9" alt="React and Next.js interfaces · Document AI with cited answers · Backend APIs built for scale · Open to 2026–27 internships">
   </picture>
-  <p>I build document Q&amp;A systems that cite their sources, APIs that hold up under load, and the backend services that connect them.</p>
-  <p><strong>AI/ML + Backend internships (2026–27)</strong></p>
+  <p>I build responsive web interfaces, the APIs behind them, and AI features like document Q&amp;A with cited answers.</p>
+  <p><strong>Frontend, full-stack &amp; AI/ML internships (2026–27)</strong></p>
   <p>
     <a href="https://www.linkedin.com/in/devendra-divakar-9649a32a4/"><img src="https://img.shields.io/badge/LinkedIn-5B21B6?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
     <a href="mailto:devdiwakar27@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
@@ -20,6 +20,21 @@
 <p align="center"><a href="#featured-projects">Projects</a> · <a href="#technology">Technology</a> · <a href="#github-activity">GitHub activity</a> · <a href="#contribution-snake">Contribution snake</a></p>
 
 ## Featured projects
+
+<h3><a href="https://github.com/Devendra2306/personal-portfolio">Personal Portfolio</a></h3>
+
+<p>A Next.js portfolio with animated project and skills sections, smooth scrolling, and a contact form.</p>
+
+<p><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>GSAP</code> · <code>Motion</code></p>
+
+<details>
+  <summary>Implementation details</summary>
+
+  <ul>
+    <li>Section reveals use a static fallback for visitors who prefer reduced motion</li>
+    <li>The projects section integrates GitHub repository data</li>
+  </ul>
+</details>
 
 <h3><a href="https://github.com/Devendra2306/CHAT-BOT-">RAG Document Q&amp;A</a></h3>
 
@@ -81,18 +96,18 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,nodejs,postgres,aws,docker,react,git&amp;theme=dark&amp;perline=8">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,postgres,aws,docker,react,git&amp;theme=light&amp;perline=8" alt="Python, FastAPI, Node.js, PostgreSQL, AWS, Docker, React and Git">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,python,fastapi,postgres,docker&amp;theme=dark&amp;perline=8">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,python,fastapi,postgres,docker&amp;theme=light&amp;perline=8" alt="React, Next.js, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL and Docker">
   </picture>
 </p>
+
+<p><img src="https://img.shields.io/badge/Frontend-7E22CE?style=flat-square" alt="Frontend"> &nbsp; HTML · CSS · TypeScript · React · Next.js · Vite · Tailwind CSS · GSAP · Motion</p>
 
 <p><img src="https://img.shields.io/badge/AI-6D28D9?style=flat-square" alt="AI"> &nbsp; Python · LangChain · RAG · ChromaDB · Gemini API · PyTorch</p>
 
 <p><img src="https://img.shields.io/badge/Backend-4338CA?style=flat-square" alt="Backend"> &nbsp; FastAPI · Node.js · Express · Django · PostgreSQL · Prisma · DynamoDB</p>
 
 <p><img src="https://img.shields.io/badge/Cloud-0F766E?style=flat-square" alt="Cloud"> &nbsp; AWS (Lambda, S3, API Gateway) · Docker · Render · Vercel</p>
-
-<p><img src="https://img.shields.io/badge/Frontend-7E22CE?style=flat-square" alt="Frontend"> &nbsp; React · Vite · TailwindCSS</p>
 
 <p><img src="https://img.shields.io/badge/Languages-4C1D95?style=flat-square" alt="Languages"> &nbsp; Python · JavaScript · Java · C++</p>
 
