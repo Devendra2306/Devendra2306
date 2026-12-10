@@ -121,7 +121,7 @@
   <img src="https://img.shields.io/badge/0%20forks%20received-0F766E?style=flat-square" alt="0 forks received">
 </p>
 
-<p align="center"><strong>Top primary languages by repository</strong><br>HTML (3) · JavaScript (3) · TypeScript (3) · Python (2) · Jupyter Notebook (1)</p>
+<p align="center"><strong>Top primary languages by repository</strong><br>HTML (3) · JavaScript (3) · Python (3) · TypeScript (2) · Jupyter Notebook (1)</p>
 
 <div align="center">
   <picture>
