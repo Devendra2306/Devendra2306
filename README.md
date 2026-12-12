@@ -118,7 +118,7 @@
 <p align="center">
   <a href="https://github.com/Devendra2306?tab=repositories"><img src="https://img.shields.io/badge/17%20original%20public%20repositories-6D28D9?style=flat-square&amp;logo=github&amp;logoColor=white" alt="17 original public repositories"></a>
   <img src="https://img.shields.io/badge/4%20stars%20earned-4338CA?style=flat-square" alt="4 stars earned">
-  <img src="https://img.shields.io/badge/0%20forks%20received-0F766E?style=flat-square" alt="0 forks received">
+  <img src="https://img.shields.io/badge/1%20forks%20received-0F766E?style=flat-square" alt="1 forks received">
 </p>
 
 <p align="center"><strong>Top primary languages by repository</strong><br>HTML (3) · JavaScript (3) · Python (3) · TypeScript (2) · Jupyter Notebook (1)</p>
